@@ -1,114 +1,114 @@
 {
   "http://127.0.0.1:5266/iptv.m3u": {
-    "fail": 11,
+    "fail": 12,
     "ok": 0
   },
   "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/bililive.m3u": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/douyuyqk.m3u": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/huyayqk.m3u": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/yylunbo.m3u": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "http://127.0.0.1:9978/proxy?do=饭太硬&type=liveList": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "http://193.123.86.190:14888/TV/iptv.php": {
     "channels": 222,
     "fail": 0,
-    "last_ok": "2026-11-28",
-    "ms": 635,
-    "ok": 12
+    "last_ok": "2026-11-29",
+    "ms": 675,
+    "ok": 13
   },
   "http://47.120.41.246:8025/vip/jar/zb.php": {
-    "channels": 152,
+    "channels": 156,
     "fail": 0,
-    "last_ok": "2026-11-28",
-    "ms": 1633,
-    "ok": 12
+    "last_ok": "2026-11-29",
+    "ms": 1510,
+    "ok": 13
   },
   "http://home.jundie.top:81/Cat/tv/live.txt": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "http://m.szyyds.cn/api.php?token=8664f352657e8b13585bcf0f84fc3512": {
     "channels": 20,
     "fail": 0,
-    "last_ok": "2026-11-28",
-    "ms": 862,
-    "ok": 12
+    "last_ok": "2026-11-29",
+    "ms": 632,
+    "ok": 13
   },
   "https://develop202.github.io/migu_video/interface.txt": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u": {
     "channels": 120,
-    "fail": 11,
+    "fail": 12,
     "last_ok": "2026-11-19",
     "ms": 4112,
     "ok": 1
   },
   "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json/list.txt": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "https://ghp.ci/raw.githubusercontent.com/MemoryCollection/IPTV/refs/heads/main/itvlist.txt": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "https://ghp.ci/raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/m3u/ipv6.m3u": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "https://ghp.ci/raw.githubusercontent.com/wwb521/live/refs/heads/main/tv.m3u": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "https://github.moeyy.xyz/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "https://iptv-org.github.io/iptv/countries/cn.m3u": {
     "channels": 157,
     "fail": 0,
-    "last_ok": "2026-11-28",
-    "ms": 36,
-    "ok": 11
+    "last_ok": "2026-11-29",
+    "ms": 100,
+    "ok": 12
   },
   "https://iptv.yang-1989.xyz/playlist.m3u": {
     "channels": 171,
     "fail": 0,
-    "last_ok": "2026-11-28",
-    "ms": 50,
-    "ok": 11
+    "last_ok": "2026-11-29",
+    "ms": 619,
+    "ok": 12
   },
   "https://live.zbds.top/tv/iptv4.m3u": {
-    "channels": 342,
+    "channels": 325,
     "fail": 0,
-    "last_ok": "2026-11-28",
-    "ms": 74,
-    "ok": 11
+    "last_ok": "2026-11-29",
+    "ms": 435,
+    "ok": 12
   },
   "https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u": {
     "channels": 130,
     "fail": 0,
-    "last_ok": "2026-11-28",
-    "ms": 78,
-    "ok": 11
+    "last_ok": "2026-11-29",
+    "ms": 118,
+    "ok": 12
   },
   "https://szyyds.cn/tv/live/x.txt": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "https://szyyds.cn/tv/live/yy.txt": {
@@ -116,36 +116,36 @@
     "ok": 0
   },
   "https://szyyds.cn/tv/x.json/yqk": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "https://testingcf.jsdelivr.net/gh/YueChan/Live@main/IPTV.m3u": {
     "channels": 96,
     "fail": 0,
-    "last_ok": "2026-11-28",
-    "ms": 37,
-    "ok": 11
+    "last_ok": "2026-11-29",
+    "ms": 46,
+    "ok": 12
   },
   "https://z.szyyds.cn/iptv": {
     "channels": 192,
     "fail": 0,
-    "last_ok": "2026-11-28",
-    "ms": 1652,
-    "ok": 12
+    "last_ok": "2026-11-29",
+    "ms": 1230,
+    "ok": 13
   },
   "https://zb.7778.uk": {
     "channels": 473,
     "fail": 0,
-    "last_ok": "2026-11-28",
-    "ms": 899,
-    "ok": 12
+    "last_ok": "2026-11-29",
+    "ms": 818,
+    "ok": 13
   },
   "https://zb.7778.uk/starlink.m3u": {
     "channels": 473,
     "fail": 0,
-    "last_ok": "2026-11-28",
-    "ms": 732,
-    "ok": 12
+    "last_ok": "2026-11-29",
+    "ms": 677,
+    "ok": 13
   },
   "https://ztha.top/TVBox/thdjk.json/lib/3d75a78a0fc7ede372c03598d6d10367.m3u": {
     "fail": 12,
@@ -156,7 +156,7 @@
     "ok": 0
   },
   "https://ztha.top/TVBox/thdjk.json/lib/douyuyqk.m3u": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "https://ztha.top/TVBox/thdjk.json/lib/fwc.m3u": {
@@ -164,7 +164,7 @@
     "ok": 0
   },
   "https://ztha.top/TVBox/thdjk.json/lib/huyayqk.m3u": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "https://ztha.top/TVBox/thdjk.json/lib/interface.txt": {
@@ -172,19 +172,19 @@
     "ok": 0
   },
   "https://ztha.top/TVBox/thdjk.json/lib/iptv.m3u": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "https://ztha.top/TVBox/thdjk.json/lib/yylunbo.m3u": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "https://ztha.top/TVBox/thdjk.json/tv/MV.txt": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   },
   "https://ztha.top/TVBox/thdjk.json/tv/thtv.txt": {
-    "fail": 12,
+    "fail": 13,
     "ok": 0
   }
 }
