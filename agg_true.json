@@ -1442,17 +1442,17 @@
       "ua": "bingcha/1.1 (mianfeifenxiang) "
     },
     {
+      "name": "电视狗(3)",
+      "type": 0,
+      "url": "http://47.120.41.246:8025/vip/jar/zb.php",
+      "epg": ""
+    },
+    {
       "name": "自动更新",
       "type": 0,
       "url": "https://z.szyyds.cn/iptv",
       "playerType": 2,
       "timeout": 10
-    },
-    {
-      "name": "电视狗(3)",
-      "type": 0,
-      "url": "http://47.120.41.246:8025/vip/jar/zb.php",
-      "epg": ""
     },
     {
       "name": "有效期27年7月",
