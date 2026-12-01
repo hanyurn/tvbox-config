@@ -1435,6 +1435,13 @@
       "epg": ""
     },
     {
+      "name": "自动更新",
+      "type": 0,
+      "url": "https://z.szyyds.cn/iptv",
+      "playerType": 2,
+      "timeout": 10
+    },
+    {
       "name": "综合直播",
       "type": 0,
       "playerType": 2,
@@ -1446,13 +1453,6 @@
       "type": 0,
       "url": "http://47.120.41.246:8025/vip/jar/zb.php",
       "epg": ""
-    },
-    {
-      "name": "自动更新",
-      "type": 0,
-      "url": "https://z.szyyds.cn/iptv",
-      "playerType": 2,
-      "timeout": 10
     },
     {
       "name": "有效期27年7月",
