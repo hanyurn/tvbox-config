@@ -1,39 +1,39 @@
 {
   "last_check": "测试 10 / 通过 5",
-  "last_fetch": "2026-12-01",
+  "last_fetch": "2026-12-04",
   "sources": [
     {
-      "channels": 361,
-      "last_check": "2026-12-01",
-      "ms": 1401,
+      "channels": 306,
+      "last_check": "2026-12-04",
+      "ms": 1972,
       "name": "IPTV4聚合",
       "url": "https://live.zbds.top/tv/iptv4.m3u"
     },
     {
       "channels": 171,
-      "last_check": "2026-12-01",
-      "ms": 215,
+      "last_check": "2026-12-04",
+      "ms": 449,
       "name": "YanG集合",
       "url": "https://iptv.yang-1989.xyz/playlist.m3u"
     },
     {
       "channels": 158,
-      "last_check": "2026-12-01",
-      "ms": 70,
+      "last_check": "2026-12-04",
+      "ms": 60,
       "name": "iptv-org CN",
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
     },
     {
       "channels": 130,
-      "last_check": "2026-12-01",
-      "ms": 80,
+      "last_check": "2026-12-04",
+      "ms": 67,
       "name": "GNTV",
       "url": "https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u"
     },
     {
       "channels": 96,
-      "last_check": "2026-12-01",
-      "ms": 96,
+      "last_check": "2026-12-04",
+      "ms": 53,
       "name": "YueChan高清",
       "url": "https://testingcf.jsdelivr.net/gh/YueChan/Live@main/IPTV.m3u"
     }
