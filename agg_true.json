@@ -1403,16 +1403,16 @@
   ],
   "lives": [
     {
+      "name": "YanG集合",
+      "url": "https://iptv.yang-1989.xyz/playlist.m3u"
+    },
+    {
       "name": "IPTV4聚合",
       "url": "https://live.zbds.top/tv/iptv4.m3u"
     },
     {
       "name": "iptv-org CN",
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
-    },
-    {
-      "name": "YanG集合",
-      "url": "https://iptv.yang-1989.xyz/playlist.m3u"
     },
     {
       "name": "GNTV",
