@@ -1411,12 +1411,12 @@
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
     },
     {
-      "name": "YanG集合",
-      "url": "https://iptv.yang-1989.xyz/playlist.m3u"
-    },
-    {
       "name": "GNTV",
       "url": "https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u"
+    },
+    {
+      "name": "YanG集合",
+      "url": "https://iptv.yang-1989.xyz/playlist.m3u"
     },
     {
       "name": "YueChan高清",
